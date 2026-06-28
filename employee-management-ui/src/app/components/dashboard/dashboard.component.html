@@ -1,0 +1,13 @@
+<div class="dashboard">
+  <nav class="navbar">
+    <span class="brand">Employee Management</span>
+    <div class="nav-links">
+      <a routerLink="/dashboard">Employees</a>
+      <button (click)="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
